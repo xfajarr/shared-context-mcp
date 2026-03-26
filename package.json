@@ -1,0 +1,35 @@
+{
+  "name": "mcp-agent-bridge",
+  "version": "3.0.0",
+  "description": "MCP server for real-time shared context across multiple AI agents and windows — Claude Code, OpenCode, Codex, and more",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "mcp-agent-bridge": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "claude-code",
+    "opencode",
+    "shared-context",
+    "multi-agent",
+    "websocket",
+    "real-time"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "express": "^4.21.2",
+    "ws": "^8.20.0",
+    "zod": "^3.24.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
